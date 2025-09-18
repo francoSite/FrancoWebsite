@@ -1,0 +1,381 @@
+{
+  "categories": [
+    {
+      "id": "polymer-modified-adhesive",
+      "name": "Franco Polymer Modified Adhesive",
+      "description": "High-performance polymer modified adhesives for various applications"
+    },
+    {
+      "id": "admixture",
+      "name": "Franco Admixture",
+      "description": "Specialty admixtures for enhanced performance"
+    },
+    {
+      "id": "grout",
+      "name": "Franco Grout",
+      "description": "Premium quality grouts for tile joints"
+    },
+    {
+      "id": "joint-filler-epoxy",
+      "name": "Franco Joint Filler / Epoxy Adhesive",
+      "description": "Joint fillers and epoxy adhesives for specialized applications"
+    },
+    {
+      "id": "tile-bonder",
+      "name": "Franco Tile Bonder",
+      "description": "Strong bonding solutions for tile installation"
+    },
+    {
+      "id": "remover-cleaner",
+      "name": "Franco Remover & Cleaner",
+      "description": "Cleaning and removal solutions for tiles"
+    },
+    {
+      "id": "spacer-tools",
+      "name": "Franco Spacer & Tools",
+      "description": "Professional tools and spacers for tile installation"
+    }
+  ],
+  "products": [
+    {
+      "id": "franco-silver-star",
+      "name": "Franco Silver Star",
+      "category": "polymer-modified-adhesive",
+      "shortDescription": "Polymer modified adhesive for small to medium format tiles",
+      "description": "Franco Silver Star is a polymer modified adhesive for installation of small to medium format tiles for floor & interior areas. For exterior use, fortify with Franco 93 crete admixture.",
+      "image": "assets/adhesive_coverage/T1.png",
+      "fields": {
+        "advantages": "Ideal for fixing tiles on floor. Meets type - 1 standard and ANSI 118.1 requirement.",
+        "applications": "Designed for internal floor applications.",
+        "suitableSurface": "Cement plaster, brick masonry, ceramic tiles & stone, concrete, cement mortar bed (with admixture).",
+        "coverage": "55-60 sq. ft. / 20 Kg bag at 3mm bed thickness.",
+        "packaging": "20 Kg",
+        "colour": "Grey & White",
+        "certification": "ISI Type - 1, ANSI A 118.1 T, EN/ISO C1T"
+      }
+    },
+    {
+      "id": "franco-gold-star",
+      "name": "Franco Gold Star",
+      "category": "polymer-modified-adhesive",
+      "shortDescription": "Cement-polymer adhesive for small & medium tiles",
+      "description": "Ideal for interior wall and exterior floor tile installation. Easy to apply and suitable for ordinary workers.",
+      "image": "assets/adhesive_coverage/T2.png",
+      "fields": {
+        "advantages": "Meets ISI Type - 2, for floor & wall, interior and exterior.",
+        "applications": "Internal floor & wall application.",
+        "suitableSurface": "Cement mortar bed, plaster, cement terrazzo.",
+        "coverage": "55-60 sq. ft. / 20 Kg bag at 3mm bed thickness.",
+        "packaging": "20 Kg",
+        "colour": "Grey & White",
+        "certification": "ISI Type - 2, ANSI A 118.1 T, EN/ISO C2T"
+      }
+    },
+    {
+      "id": "franco-diamond-star",
+      "name": "Franco Diamond Star",
+      "category": "polymer-modified-adhesive",
+      "shortDescription": "Exterior adhesive for tiles and stones",
+      "description": "High adhesion, suitable for vitrified, glass mosaic, porcelain and all natural stones. For exterior & interior walls.",
+      "image": "assets/adhesive_coverage/T3.png",
+      "fields": {
+        "advantages": "Superior bond, single component, long open time.",
+        "applications": "Exterior & interior applications.",
+        "suitableSurface": "Concrete, plaster, brick masonry, tiles & stone.",
+        "coverage": "55-60 sq. ft. / 20 Kg bag at 3mm bed thickness.",
+        "packaging": "20 Kg",
+        "colour": "Grey & White",
+        "certification": "ISI Type - 3, ANSI A 118.4 ET, EN/ISO C2TES1"
+      }
+    },
+    {
+      "id": "franco-platinum-star",
+      "name": "Franco Platinum Super Platinum/ Stone Adhesive",
+      "category": "polymer-modified-adhesive",
+      "shortDescription": "Premium wall & floor thin set adhesive",
+      "description": "For large format tile, vitrified tiles, marble & stone. Use with Franco 93 or 3333 admixture.",
+      "image": "assets/adhesive_coverage/T4.png",
+      "fields": {
+        "advantages": "High strength, extended open time, premium adhesive.",
+        "applications": "Interior & exterior floors and walls.",
+        "suitableSurface": "Cement, tiles, stone, plaster, concrete, terrazzo.",
+        "coverage": "55-60 sq. ft. / 20 Kg bag at 3mm bed thickness.",
+        "packaging": "20 Kg",
+        "colour": "Grey & White",
+        "certification": "ISI Type - 4, ANSI A 118.4 ET, EN/ISO C2TES2"
+      }
+    },
+    {
+      "id": "franco-pu-allrounder",
+      "name": "Franco All Rounder PU Adhesive",
+      "category": "polymer-modified-adhesive",
+      "shortDescription": "Two-component PU adhesive for any surface",
+      "description": "PU adhesive for ceramic, vitrified, glass mosaic, and natural stone. Highly elastic and thixotropic.",
+      "image": "assets/adhesive_coverage/PU.png",
+      "fields": {
+        "advantages": "Highly elastic, suitable for deformable surfaces.",
+        "applications": "Any tile/stone on any substrate.",
+        "coverage": "N/A",
+        "packaging": "4 Kg & 8 Kg sets",
+        "colour": "White",
+        "certification": "ANSI A 118.4 ET, EN: 12004, ISO, 15477:2019 Type - 5"
+      }
+    },
+    {
+      "id": "franco-polycryl-1051",
+      "name": "Franco Polycryl 1051",
+      "category": "polymer-modified-adhesive",
+      "shortDescription": "Readymade polymer adhesive",
+      "description": "Single component ready-to-use adhesive for glass mosaic, vitrified and ceramic tiles.",
+      "image": "assets/product_images/polycryl1051.png",
+      "fields": {
+        "advantages": "Ready to use, no mixing required.",
+        "applications": "Dry wall boards, cement surfaces.",
+        "coverage": "60 sq. ft. per 20 Kg.",
+        "packaging": "5, 10, 20 Kg",
+        "colour": "Off White",
+        "certification": "N/A"
+      }
+    },
+    {
+      "id": "franco-aac-jointing",
+      "name": "Franco AAC Block Jointing Mortar",
+      "category": "polymer-modified-adhesive",
+      "shortDescription": "Ready to mix AAC block mortar",
+      "description": "For mechanical bonding and adhesion of AAC blocks. No curing required.",
+      "image": "assets/product_images/aacblockjoint.png",
+      "fields": {
+        "advantages": "Ready to use, high adhesion, no curing needed.",
+        "applications": "AAC blocks, cement mortar blocks, hollow blocks.",
+        "coverage": "100 sq. ft. / 50 Kg @ 2-3mm thickness.",
+        "packaging": "30 Kg & 50 Kg",
+        "colour": "Grey",
+        "certification": "ISI Type - 2, ANSI A 118.1 T, EN/ISO C2T"
+      }
+    },
+    {
+      "id": "franco-333-admixture",
+      "name": "Franco 333 Admixture",
+      "category": "admixture",
+      "shortDescription": "Polymer admixture for cement applications",
+      "description": "Dilutable admixture for mortar, plaster, screed. Improves strength, flexibility, durability.",
+      "image": "assets/product_images/333ad.png",
+      "fields": {
+        "advantages": "Used as primer, enhances strength & water resistance.",
+        "applications": "Interior, exterior, underwater, plaster, screed.",
+        "coverage": "Varies by use.",
+        "packaging": "5 Ltr, 20 Ltr, 200 Ltr",
+        "colour": "N/A",
+        "certification": "N/A"
+      }
+    },
+    {
+      "id": "franco-grout-admixture",
+      "name": "Franco Grout Admixture",
+      "category": "admixture",
+      "shortDescription": "Liquid admixture for enhanced grout",
+      "description": "Enhances strength, flexibility, water resistance of sanded & unsanded grout.",
+      "image": "assets/product_images/GROUT ADMIXTURE.png",
+      "fields": {
+        "advantages": "Colour fast, water repellent, easy to clean.",
+        "applications": "Mix with grout to improve performance.",
+        "coverage": "Varies",
+        "packaging": "100ml, 200ml, 400ml, 5L, 20L",
+        "colour": "N/A",
+        "certification": "N/A"
+      }
+    },
+    {
+      "id": "franco-unsanded-grout",
+      "name": "Franco Cementitious Grout (Unsanded)",
+      "category": "grout",
+      "shortDescription": "Unsanded grout for 1-3mm joints",
+      "description": "For vitrified, ceramic tiles and stones. Durable, colour-fast grout.",
+      "image": "assets/product_images/GROUT.png",
+      "fields": {
+        "advantages": "Non-shrinking, non-cracking, economical.",
+        "applications": "Tile joints 1-3mm.",
+        "coverage": "Varies by tile size and grout width.",
+        "packaging": "1 Kg, 10 Kg, 20 Kg",
+        "colour": "Multiple shades",
+        "certification": "Exceeds ANSI A 118.6"
+      }
+    },
+    {
+      "id": "franco-sanded-grout",
+      "name": "Franco Cementitious Grout (Sanded)",
+      "category": "grout",
+      "shortDescription": "Sanded grout for 3-12mm joints",
+      "description": "Factory-mixed grout with cement, polymer and aggregates for non-absorbent tiles. Suitable for interior and exterior use.",
+      "image": "assets/product_images/GROUT.png",
+      "fields": {
+        "advantages": "Hard, durable, colour-fast, economical.",
+        "applications": "Residential, commercial and external facades. For tile joints 3-12mm.",
+        "coverage": "(Tile Length + Tile Breadth) × Tile Thickness × Joint Width × 1.75",
+        "packaging": "1 Kg, 10 Kg, 20 Kg",
+        "colour": "Available in all colours as per shade card",
+        "certification": "Exceeds ANSI A 118.6"
+      }
+    },
+    {
+      "id": "franco-epoxy-joint-filler",
+      "name": "Franco Epoxy Joint Filler",
+      "category": "joint-filler-epoxy",
+      "shortDescription": "Chemical resistant epoxy grout",
+      "description": "3-part epoxy grout for industrial/commercial tiles and stones.",
+      "image": "assets/product_images/EPOXY GROUTXZXZX.png",
+      "fields": {
+        "advantages": "Chemical, heat and bacteria resistant.",
+        "applications": "Food plants, kitchens, industrial use.",
+        "coverage": "Varies by tile and joint size.",
+        "packaging": "1 Kg, 5 Kg, 10 Kg",
+        "colour": "Available in 15 shades",
+        "certification": "Meets ANSI A 118.3"
+      }
+    },
+    {
+      "id": "franco-epoxy-glitter",
+      "name": "Franco Epoxy Glitter",
+      "category": "joint-filler-epoxy",
+      "shortDescription": "Glitter epoxy grout for decorative tile joints",
+      "description": "Three-component sparkling epoxy grout for walls and floors. Enhances tile joints with a glitter finish. Stain and chemical resistant.",
+      "image": "assets/product_images/EPOXY GROUTXZXZX.png",
+      "fields": {
+        "advantages": "Sparkling look, stain and chemical resistant.",
+        "applications": "Restaurants, hotels, kitchens, bathrooms, lobbies, pools, showrooms.",
+        "coverage": "(Tile Length + Tile Breadth) × Tile Thickness × Joint Width × 1.75 / (Tile Length + Joint Width)(Tile Breadth + Joint Width)",
+        "packaging": "1 Kg, 5 Kg, 10 Kg",
+        "colour": "Available in 15 colours",
+        "certification": "Meets ANSI A 118.3"
+      }
+    },
+    {
+      "id": "franco-polymer-modified-grout",
+      "name": "Franco Polymer Modified Grout",
+      "category": "grout",
+      "shortDescription": "Flexible polymer-modified grout",
+      "description": "Polymer-modified high strength grout. Non-porous, water repellent and flexible. Exceeds strength of normal grouts.",
+      "image": "assets/product_images/PS.png",
+      "fields": {
+        "advantages": "Shock resistant, water repellent, easy to clean.",
+        "applications": "Flexible, non-porous grout for various tiles.",
+        "coverage": "Varies according to application.",
+        "packaging": "1 Kg",
+        "colour": "White, ivory, brown, black and custom shades",
+        "certification": "N/A"
+      }
+    },
+    {
+      "id": "franco-369-epoxy-anchor",
+      "name": "Franco 369 Epoxy Anchor Adhesive",
+      "category": "joint-filler-epoxy",
+      "shortDescription": "Epoxy adhesive for heavy tiles and slabs",
+      "description": "Two-component high strength epoxy for spot fixing of marble, stone slabs, and heavy tiles on walls. No clamps or mechanical anchors needed.",
+      "image": "assets/product_images/EPOXY_ANCHOR_369.png",
+      "fields": {
+        "advantages": "Permanent bond, shock and vibration resistant.",
+        "applications": "External facades, wall slab fixing, marble and heavy tile anchoring.",
+        "coverage": "Varies by usage.",
+        "packaging": "5 Kg, 10 Kg (Normal & Fast Setting)",
+        "colour": "Off white (tintable with pigment)",
+        "certification": "N/A"
+      }
+    },
+    {
+      "id": "franco-tile-bonder",
+      "name": "Franco Tile Bonder",
+      "category": "tile-bonder",
+      "shortDescription": "Single component cement bonder",
+      "description": "Enhances bonding of cement mortar for tile installation.",
+      "image": "assets/product_images/TILE BONDERXZXZ.png",
+      "fields": {
+        "advantages": "Improves flexibility, water curing.",
+        "applications": "Wall & floor tiling.",
+        "coverage": "Depends on mix ratio.",
+        "packaging": "300gm, 1 Kg",
+        "colour": "White",
+        "certification": "N/A"
+      }
+    },
+  {
+    "id": "franco-cutfast-epoxy-remover",
+    "name": "Franco Cutfast Epoxy Remover",
+    "category": "remover-cleaner",
+    "shortDescription": "Removes epoxy haze and stains",
+    "description": "Chemical-based remover for epoxy grout, adhesive haze, and hard water stains. For tile and stone surfaces.",
+    "image": "assets/product_images/FRANCO MARBLE.png",
+    "fields": {
+      "advantages": "Fast acting, non-corrosive, easy to use.",
+      "applications": "Epoxy surface stain and haze removal.",
+      "coverage": "250–2500 sq.ft per litre (surface dependent).",
+      "packaging": "500 ml, 1 L",
+      "colour": "N/A",
+      "certification": "N/A"
+    }
+  },
+  {
+    "id": "franco-cutfast-tile-cleaner",
+    "name": "Franco Cutfast Tile Cleaner",
+    "category": "remover-cleaner",
+    "shortDescription": "Heavy-duty cleaner for ceramic tiles",
+    "description": "Powerful cleaner for ceramic tiles. Removes tough stains. Suitable for daily maintenance.",
+    "image": "assets/product_images/FRANCO TILE.png",
+    "fields": {
+      "advantages": "Fast acting, economical, non-corrosive.",
+      "applications": "Kitchens, bathrooms, floors, countertops.",
+      "coverage": "15–50 sq. ft. per litre.",
+      "packaging": "1 L, 5 L, 20 L",
+      "colour": "N/A",
+      "certification": "N/A"
+    }
+  },
+  {
+    "id": "franco-cutfast-cp-cleaner",
+    "name": "Franco Cutfast C.P. Cleaner",
+    "category": "remover-cleaner",
+    "shortDescription": "Cleaner for C.P. fittings & sanitaryware",
+    "description": "Special cleaner for hard water stains and scaling on C.P. fittings and sanitary surfaces.",
+    "image": "assets/product_images/FRANCO TP.png",
+    "fields": {
+      "advantages": "Fast acting, removes hard stains easily.",
+      "applications": "Sanitaryware, bathroom fittings.",
+      "coverage": "Varies by usage.",
+      "packaging": "250 ml, 500 ml, 1 L, 5 L",
+      "colour": "N/A",
+      "certification": "N/A"
+    }
+  },
+  {
+    "id": "franco-spacer",
+    "name": "Franco Spacer",
+    "category": "spacer-tools",
+    "shortDescription": "Plastic tile spacers in various sizes",
+    "description": "Heavy-duty plastic spacers for tile alignment, available in multiple thicknesses.",
+    "image": "assets/product_images/SPACER.png",
+    "fields": {
+      "advantages": "Accurate and easy to use.",
+      "applications": "Tile installation – ceramic, vitrified, etc.",
+      "coverage": "N/A",
+      "packaging": "100 & 1000 pieces",
+      "colour": "N/A",
+      "certification": "N/A"
+    }
+  },
+  {
+    "id": "franco-trowel",
+    "name": "Franco Trowel For Adhesive & Grout",
+    "category": "spacer-tools",
+    "shortDescription": "Application tool for adhesive and grout",
+    "description": "Specially designed trowel for uniform application of adhesive and grout during tile installation.",
+    "image": "assets/product_images/TROWEL.png",
+    "fields": {
+      "advantages": "Ensures uniform bed thickness.",
+      "applications": "Spreading tile adhesive and grout.",
+      "coverage": "Tool, not applicable.",
+      "packaging": "N/A",
+      "colour": "Metallic / Plastic",
+      "certification": "N/A"
+    }
+  }
+  ]
+}
